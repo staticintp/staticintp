@@ -1,4 +1,29 @@
 ## Hi there 👋
+🛠 Skills & Tools
+👨‍💻 Programming Languages
+PythonJavaJavaScript
+
+💻 Frontend
+HTMLCSSjQueryBootstrapRedux
+
+🖥 Backend & Frameworks
+SpringNode.jsFastAPIREST APIApache Tomcat
+
+🧠 AI & ML
+YOLOHugging FacePyTorch
+
+🧮 Database & Data Tools
+Oracle SQLSQL DeveloperFirebaseJSON
+
+⚙️ Build Tools
+GradleMaven
+
+💻 IDE & Tools
+Visual Studio CodeEclipsePyCharmIntelliJ IDEAAndroid StudioJupyter Notebook
+
+☁️ Others
+GitGitHubNotionFigma
+
 
 <!--
 **staticintp/staticintp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
